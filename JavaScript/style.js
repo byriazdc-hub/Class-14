@@ -41,13 +41,13 @@ let amount = 18000;
 let age = 26;
 
 if (areas=="Dhaka") {
-    console.log("This is Correct Location");
+  
 
     if (amount>=18000 && amount<=25000) {
-        console.log("Perfact amount. so I agree");
+
            
             if (age>=26 && age<=30) {
-                console.log("Age is Perfact");
+                console.log("Age is Perfact. So I agree!!");
                 
             } else {
                  console.log("Age is Not Perfact. So Get Out");
